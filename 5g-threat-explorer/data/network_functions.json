@@ -1,0 +1,50 @@
+[
+    {
+        "id": "AMF",
+        "name": "Access and Mobility Management Function",
+        "segment": "5G Core",
+        "description": "Manages device registration, access and mobility.",
+        "security_concern": "Unauthorized access and signalling disruption.",
+        "mitigation": "Authentication and signalling monitoring."
+    },
+    {
+        "id": "SMF",
+        "name": "Session Management Function",
+        "segment": "5G Core",
+        "description": "Establishes and manages data sessions.",
+        "security_concern": "Unauthorized session manipulation.",
+        "mitigation": "API authorization and session monitoring."
+    },
+    {
+        "id": "UPF",
+        "name": "User Plane Function",
+        "segment": "5G Core",
+        "description": "Forwards user data between networks.",
+        "security_concern": "Traffic interception and service disruption.",
+        "mitigation": "Network segmentation and traffic monitoring."
+    },
+    {
+        "id": "AUSF",
+        "name": "Authentication Server Function",
+        "segment": "5G Core",
+        "description": "Supports subscriber authentication.",
+        "security_concern": "Authentication abuse.",
+        "mitigation": "Secure authentication and access logging."
+    },
+    {
+        "id": "UDM",
+        "name": "Unified Data Management",
+        "segment": "5G Core",
+        "description": "Manages subscriber information.",
+        "security_concern": "Unauthorized access to subscriber data.",
+        "mitigation": "Access controls and data protection."
+    },
+    {
+        "id": "NRF",
+        "name": "Network Repository Function",
+        "segment": "5G Core",
+        "description": "Supports network function registration and discovery.",
+        "security_concern": "Unauthorized network function discovery.",
+        "mitigation": "Mutual TLS and API authorization."
+    }
+]

@@ -1,0 +1,35 @@
+[
+    {
+        "id": "DEMO-001",
+        "name": "Unauthorized Service Discovery",
+        "component": "NRF",
+        "category": "Discovery",
+        "severity": "Medium",
+        "impact": "Confidentiality",
+        "description": "Unauthorized access to network service information.",
+        "detection": "Monitor unusual service discovery requests.",
+        "mitigation": "Enforce API authorization and mutual TLS."
+    },
+    {
+        "id": "DEMO-002",
+        "name": "Service Disruption",
+        "component": "AMF",
+        "category": "Impact",
+        "severity": "High",
+        "impact": "Availability",
+        "description": "Disruption of registration and mobility services.",
+        "detection": "Monitor service availability and signalling errors.",
+        "mitigation": "Implement rate limiting and redundancy."
+    },
+    {
+        "id": "DEMO-003",
+        "name": "Subscriber Data Exposure",
+        "component": "UDM",
+        "category": "Data Exposure",
+        "severity": "High",
+        "impact": "Confidentiality",
+        "description": "Unauthorized exposure of subscriber information.",
+        "detection": "Monitor unusual subscriber data access.",
+        "mitigation": "Enforce access controls and encryption."
+    }
+]
